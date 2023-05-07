@@ -17,4 +17,4 @@ Welcome to the baekjoon-algorithm wiki!
 - 안송주
 
 - 조예지
-[1918. 후위 표기식](https://www.acmicpc.net/problem/1918)
+[Class4. Gold2 1918. 후위 표기식](https://www.acmicpc.net/problem/1918)
