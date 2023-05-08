@@ -12,9 +12,7 @@ Welcome to the baekjoon-algorithm wiki!
 
 ## Week4
 
-- 이승구
-
-- 안송주
-
-- 조예지
-[Class4. Gold2 No.1918 후위 표기식](https://www.acmicpc.net/problem/1918)
+- [2023Y 18W](https://www.acmicpc.net/group/workbook/view/17769/57462)
+ - [Class4. Gold2 No.1918 후위 표기식](https://www.acmicpc.net/problem/1918)
+ - [1717. 집합의 표현](https://www.acmicpc.net/problem/1717)
+ - [9095. 1,2,3 더하기](https://www.acmicpc.net/problem/9095)
