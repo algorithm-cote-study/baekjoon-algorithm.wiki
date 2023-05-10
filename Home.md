@@ -3,9 +3,7 @@ Welcome to the baekjoon-algorithm wiki!
 ## Week3
 
 - 이승구
-[2630.색종이 만들기][]
-[2630.색종이 만들기]: https://www.acmicpc.net/problem/2630
-
+<a href="https://www.acmicpc.net/problem/2630" target="_blank">2630.색종이 만들기</a>
 - 안송주
 [16236.아기 상어](https://www.acmicpc.net/problem/16236)
 - 조예지
