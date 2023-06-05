@@ -35,3 +35,10 @@ Welcome to the baekjoon-algorithm wiki!
   - [1202. 보석 도둑](https://www.acmicpc.net/problem/1202)
   - [1922. 네트워크 연결](https://www.acmicpc.net/problem/1922)
   - [14503. 로봇 청소기](https://www.acmicpc.net/problem/14503)
+
+## Week22
+### 안송주 출제
+- [2023Y 22W](https://www.acmicpc.net/group/workbook/17769)
+  - [9019. DSLR](https://www.acmicpc.net/problem/9019)
+  - [10815. 숫자 카드](https://www.acmicpc.net/problem/10815)
+  - [1300. K번째 수](https://www.acmicpc.net/problem/1300)
