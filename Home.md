@@ -38,14 +38,14 @@ Welcome to the baekjoon-algorithm wiki!
 
 ## Week22
 ### 안송주 출제
-- [2023Y 22W](https://www.acmicpc.net/group/workbook/17769)
+- [2023Y 22W](https://www.acmicpc.net/group/workbook/view/17769/58401)
   - [9019. DSLR](https://www.acmicpc.net/problem/9019)
   - [10815. 숫자 카드](https://www.acmicpc.net/problem/10815)
   - [1300. K번째 수](https://www.acmicpc.net/problem/1300)
 
 ## Week23
 ### 이승구 출제
-- [2023Y 23W]()
+- [2023Y 23W](https://www.acmicpc.net/group/workbook/view/17769/58587)
   - [1459. 걷기](https://www.acmicpc.net/problem/1459)
   - [16916. 부분 문자열](https://www.acmicpc.net/problem/16916)
   - [11559. Puyo Puyo](https://www.acmicpc.net/problem/11559)
