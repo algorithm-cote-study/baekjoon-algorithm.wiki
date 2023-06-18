@@ -54,6 +54,6 @@ Welcome to the baekjoon-algorithm wiki!
 ### 조예지 출제
 - [2023Y 24W](https://www.acmicpc.net/group/workbook/view/17769/58771)
   - [1994. 등차수열](https://www.acmicpc.net/problem/1994)
-  - [1600. 말이 되고픈 원숭이](https://www.acmicpc.net/problem/1600)
-  - [2146. 다리 만들기](https://www.acmicpc.net/problem/2146)
+  - [1987. 알파벳](https://www.acmicpc.net/problem/1987)
+  - [10451. 순열 사이클](https://www.acmicpc.net/problem/10451)
 
