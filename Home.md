@@ -49,3 +49,11 @@ Welcome to the baekjoon-algorithm wiki!
   - [1459. 걷기](https://www.acmicpc.net/problem/1459)
   - [16916. 부분 문자열](https://www.acmicpc.net/problem/16916)
   - [11559. Puyo Puyo](https://www.acmicpc.net/problem/11559)
+
+## Week24
+### 조예지 출제
+- [2023Y 24W](https://www.acmicpc.net/group/workbook/view/17769/58771)
+  - [1994. 등차수열](https://www.acmicpc.net/problem/1994)
+  - [1600. 말이 되고픈 원숭이](https://www.acmicpc.net/problem/1600)
+  - [2146. 다리 만들기](https://www.acmicpc.net/problem/2146)
+
