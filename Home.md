@@ -59,7 +59,7 @@ Welcome to the baekjoon-algorithm wiki!
 
 ## Week25
 ### 안송주 출제
-- [2023Y 25W]()
+- [2023Y 25W](https://www.acmicpc.net/group/workbook/view/17769/59037)
   - [5582. 공통 부분 문자열](https://www.acmicpc.net/problem/5582)
   - [2629. 양팔저울](https://www.acmicpc.net/problem/2629)
   - [17213. 과일 서리](https://www.acmicpc.net/problem/17213)
