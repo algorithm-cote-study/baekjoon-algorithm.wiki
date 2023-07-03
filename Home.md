@@ -64,3 +64,9 @@ Welcome to the baekjoon-algorithm wiki!
   - [2629. 양팔저울](https://www.acmicpc.net/problem/2629)
   - [17213. 과일 서리](https://www.acmicpc.net/problem/17213)
 
+## Week26
+### 이승구 출제
+- [2023Y 26W]()
+  - [2468. 안전영역](https://www.acmicpc.net/problem/2468)
+  - [1700. 멀티탭 스케쥴링](https://www.acmicpc.net/problem/1700)
+  - [1806. 부분합](https://www.acmicpc.net/problem/1806)
