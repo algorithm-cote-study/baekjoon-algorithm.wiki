@@ -66,7 +66,14 @@ Welcome to the baekjoon-algorithm wiki!
 
 ## Week26
 ### 이승구 출제
-- [2023Y 26W]()
+- [2023Y 26W](https://www.acmicpc.net/group/workbook/view/17769/59294)
   - [2468. 안전영역](https://www.acmicpc.net/problem/2468)
   - [1700. 멀티탭 스케쥴링](https://www.acmicpc.net/problem/1700)
   - [1806. 부분합](https://www.acmicpc.net/problem/1806)
+
+## Week27
+### 조예지 출제
+- [2023Y 27W](https://www.acmicpc.net/group/workbook/view/17769/59491)
+  - [1695. 팰린드롬 만들기](https://www.acmicpc.net/problem/14226)
+  - [14226. 이모티콘](https://www.acmicpc.net/problem/1700)
+  - [3568. isharp](https://www.acmicpc.net/problem/3568)
