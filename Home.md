@@ -74,6 +74,7 @@ Welcome to the baekjoon-algorithm wiki!
 ## Week27
 ### 조예지 출제
 - [2023Y 27W](https://www.acmicpc.net/group/workbook/view/17769/59491)
-  - [1695. 팰린드롬 만들기](https://www.acmicpc.net/problem/14226)
-  - [14226. 이모티콘](https://www.acmicpc.net/problem/1700)
   - [3568. isharp](https://www.acmicpc.net/problem/3568)
+  - [2504. 괄호의 값](https://www.acmicpc.net/problem/2504)
+  - [3085. 사탕게임](https://www.acmicpc.net/problem/3085)
+
