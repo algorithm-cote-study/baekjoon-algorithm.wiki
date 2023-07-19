@@ -80,7 +80,7 @@ Welcome to the baekjoon-algorithm wiki!
 
 ## Week28
 ### 안송주 출제
-- [2023Y 28W](https://www.acmicpc.net/group/workbook/view/)
+- [2023Y 28W](https://www.acmicpc.net/group/workbook/view/17769/59965)
   - [1965. 상자넣기](https://www.acmicpc.net/problem/1965)
   - [1149. RGB거리](https://www.acmicpc.net/problem/1149)
   - [16953. A → B](https://www.acmicpc.net/problem/16953)
