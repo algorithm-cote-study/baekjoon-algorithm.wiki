@@ -84,3 +84,10 @@ Welcome to the baekjoon-algorithm wiki!
   - [1965. 상자넣기](https://www.acmicpc.net/problem/1965)
   - [1149. RGB거리](https://www.acmicpc.net/problem/1149)
   - [16953. A → B](https://www.acmicpc.net/problem/16953)
+
+## Week29
+### 이승구 출제
+- [2023Y 29W](https://www.acmicpc.net/group/workbook/view/17769/60140)
+  - [2096. 내려가기](https://www.acmicpc.net/problem/2096)
+  - [2003. 수들의 합2](https://www.acmicpc.net/problem/2003)
+  - [2531. 회전 초밥](https://www.acmicpc.net/problem/2531)
