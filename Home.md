@@ -26,3 +26,4 @@ Welcome to the baekjoon-algorithm wiki!
 |Week29|이승구|[2023Y 29W](https://www.acmicpc.net/group/workbook/view/17769/60140)|[2096. 내려가기](https://www.acmicpc.net/problem/2096)|[2003. 수들의 합2](https://www.acmicpc.net/problem/2003)|[2531. 회전 초밥](https://www.acmicpc.net/problem/2531)|
 |Week30|조예지|[2023Y 30W](https://www.acmicpc.net/group/workbook/view/17769/60428)|[13144. List of Unique Numbers](https://www.acmicpc.net/problem/13144)|[5972. 택배배송](https://www.acmicpc.net/problem/5972)|[2075. N번째 큰 수](https://www.acmicpc.net/problem/2075)|
 |Week31|안송주|[2023Y 31W](https://www.acmicpc.net/group/workbook/view/17769/60735)|[17220. 마약수사대](https://www.acmicpc.net/problem/17220)|[23818. 원수의 원수](https://www.acmicpc.net/problem/23818)|[2644. 촌수계산](https://www.acmicpc.net/problem/2644)|
+|Week47|조예지|[2023Y 47W](https://www.acmicpc.net/group/workbook/view/17769/64046)|[23971. ZOAC4](https://www.acmicpc.net/problem/23971)|[5073. 삼각형과 세변](https://www.acmicpc.net/problem/5073)|
